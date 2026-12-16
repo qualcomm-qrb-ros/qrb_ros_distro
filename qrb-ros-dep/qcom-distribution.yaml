@@ -71,12 +71,15 @@ qrb_ros_vision_msgs:
 libqrb-video-v4l2:
   ubuntu:
     noble: [libqrb-video-v4l2-1]
+    resolute: [libqrb-video-v4l2-1]
 libqrb-video-v4l2-dev:
   ubuntu:
     noble: [libqrb-video-v4l2-dev]
+    resolute: [libqrb-video-v4l2-dev]
 qrb_video_v4l2_lib:
   ubuntu:
     noble: [libqrb-video-v4l2-dev]
+    resolute: [libqrb-video-v4l2-dev]
 camxapi-dev:
   ubuntu:
     noble: [qcom-camxapi-dev]
