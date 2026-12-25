@@ -10,6 +10,7 @@ ncnn-dev:
 dmabuf_transport:
   ubuntu:
     noble: [ros-jazzy-dmabuf-transport]
+    resolute: [ros-lyrical-dmabuf-transport]
 libqnn1:
   ubuntu:
     noble: [libqnn1]
@@ -29,45 +30,59 @@ libtensorflow-lite-qcom-dev:
 lib_mem_dmabuf:
   ubuntu:
     noble: [ros-jazzy-lib-mem-dmabuf]
+    resolute: [ros-lyrical-lib-mem-dmabuf]
 qrb_yolo_process:
   ubuntu:
     noble: [ros-jazzy-qrb-yolo-process]
+    resolute: [ros-lyrical-qrb-yolo-process]
 qrb_sensor_client:
   ubuntu:
     noble: [ros-jazzy-qrb-sensor-client]
+    resolute: [ros-lyrical-qrb-sensor-client]
 qrb_ros_cv_tensor_common_process:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-cv-tensor-common-process]
+    resolute: [ros-lyrical-qrb-ros-cv-tensor-common-process]
 qrb_ros_system_monitor_interfaces:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-system-monitor-interfaces]
+    resolute: [ros-lyrical-qrb-ros-system-monitor-interfaces]
 qrb_ros_transport_image_type:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-transport-image-type]
+    resolute: [ros-lyrical-qrb-ros-transport-image-type]
 qrb_ros_transport_imu_type:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-transport-imu-type]
+    resolute: [ros-lyrical-qrb-ros-transport-imu-type]
 qrb_ros_transport_point_cloud2_type:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-transport-point-cloud2-type]
+    resolute: [ros-lyrical-qrb-ros-transport-point-cloud2-type]
 qrb_ros_camera:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-camera]
+    resolute: [ros-lyrical-qrb-ros-camera]
 qrb_ros_nn_inference:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-nn-inference]
+    resolute: [ros-lyrical-qrb-ros-nn-inference]
 qrb_ros_yolo_process:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-yolo-process]
+    resolute: [ros-lyrical-qrb-ros-yolo-process]
 qrb_ros_tensor_list_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-tensor-list-msgs]
+    resolute: [ros-lyrical-qrb-ros-tensor-list-msgs]
 qrb_ros_slam_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-slam-msgs]
+    resolute: [ros-lyrical-qrb-ros-slam-msgs]
 qrb_ros_vision_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-vision-msgs]
+    resolute: [ros-lyrical-qrb-ros-vision-msgs]
 libqrb-video-v4l2:
   ubuntu:
     noble: [libqrb-video-v4l2-1]
@@ -100,15 +115,25 @@ qcom-adreno-dev:
     noble: [qcom-adreno-dev]
     resolute: [qcom-adreno-dev]
 ros2_benchmark_interfaces:
-  ubuntu: [ros-jazzy-ros2-benchmark-interfaces]
+  ubuntu:
+    noble: [ros-jazzy-ros2-benchmark-interfaces]
+    resolute: [ros-lyrical-ros2-benchmark-interfaces]
 ros2_benchmark:
-  ubuntu: [ros-jazzy-ros2-benchmark]
+  ubuntu:
+    noble: [ros-jazzy-ros2-benchmark]
+    resolute: [ros-lyrical-ros2-benchmark]
 qrb_ros_benchmark:
-  ubuntu: [ros-jazzy-qrb-ros-benchmark]
+  ubuntu:
+    noble: [ros-jazzy-qrb-ros-benchmark]
+    resolute: [ros-lyrical-qrb-ros-benchmark]
 qrb_ros_audio_common_msgs:
-  ubuntu: [ros-jazzy-qrb-ros-audio-common-msgs]
+  ubuntu:
+    noble: [ros-jazzy-qrb-ros-audio-common-msgs]
+    resolute: [ros-lyrical-qrb-ros-audio-common-msgs]
 qrb_ros_audio_service_msgs:
-  ubuntu: [ros-jazzy-qrb-ros-audio-service-msgs]
+  ubuntu:
+    noble: [ros-jazzy-qrb-ros-audio-service-msgs]
+    resolute: [ros-lyrical-qrb-ros-audio-service-msgs]
 qrb_audio_common_lib:
   ubuntu: [qrb-audio-common-lib]
 qrb_audio_manager:
@@ -118,131 +143,175 @@ libpulse-dev:
 libsndfile1-dev:
   ubuntu: [libsndfile1-dev]
 qrb_colorspace_convert_lib:
-  ubuntu: [ros-jazzy-qrb-colorspace-convert-lib]
+  ubuntu:
+    noble: [ros-jazzy-qrb-colorspace-convert-lib]
+    resolute: [ros-lyrical-qrb-colorspace-convert-lib]
 qrb_ros_colorspace_convert:
-  ubuntu: [ros-jazzy-qrb-ros-colorspace-convert]
+  ubuntu:
+    noble: [ros-jazzy-qrb-ros-colorspace-convert]
+    resolute: [ros-lyrical-qrb-ros-colorspace-convert]
 ocr_service:
   ubuntu:
     noble: [ros-jazzy-ocr-service]
+    resolute: [ros-lyrical-ocr-service]
 ocr_msg:
   ubuntu:
     noble: [ros-jazzy-ocr-msg]
+    resolute: [ros-lyrical-ocr-msg]
 
 # QIRP PPA: ROS packages
 orbbec_camera:
   ubuntu:
     noble: [ros-jazzy-orbbec-camera]
+    resolute: [ros-lyrical-orbbec-camera]
 orbbec_camera_msgs:
   ubuntu:
     noble: [ros-jazzy-orbbec-camera-msgs]
+    resolute: [ros-lyrical-orbbec-camera-msgs]
 qcom_cartographer:
   ubuntu:
     noble: [ros-jazzy-qcom-cartographer]
+    resolute: [ros-lyrical-qcom-cartographer]
 qcom_cartographer_ros:
   ubuntu:
     noble: [ros-jazzy-qcom-cartographer-ros]
+    resolute: [ros-lyrical-qcom-cartographer-ros]
 qrb_amr_manager:
   ubuntu:
     noble: [ros-jazzy-qrb-amr-manager]
+    resolute: [ros-lyrical-qrb-amr-manager]
 qrb_battery_client:
   ubuntu:
     noble: [ros-jazzy-qrb-battery-client]
+    resolute: [ros-lyrical-qrb-battery-client]
 qrb_camera:
   ubuntu:
     noble: [ros-jazzy-qrb-camera]
+    resolute: [ros-lyrical-qrb-camera]
 qrb_colorspace_convert_lib_opencv:
   ubuntu:
     noble: [ros-jazzy-qrb-colorspace-convert-lib-opencv]
+    resolute: [ros-lyrical-qrb-colorspace-convert-lib-opencv]
 qrb_follow_path_manager:
   ubuntu:
     noble: [ros-jazzy-qrb-follow-path-manager]
+    resolute: [ros-lyrical-qrb-follow-path-manager]
 qrb_inference_manager:
   ubuntu:
     noble: [ros-jazzy-qrb-inference-manager]
+    resolute: [ros-lyrical-qrb-inference-manager]
 qrb_ros_amr:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-amr]
+    resolute: [ros-lyrical-qrb-ros-amr]
 qrb_ros_amr_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-amr-msgs]
+    resolute: [ros-lyrical-qrb-ros-amr-msgs]
 qrb_ros_audio_common:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-audio-common]
+    resolute: [ros-lyrical-qrb-ros-audio-common]
 qrb_ros_audio_service:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-audio-service]
+    resolute: [ros-lyrical-qrb-ros-audio-service]
 qrb_ros_battery:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-battery]
+    resolute: [ros-lyrical-qrb-ros-battery]
 qrb_ros_colorspace_convert_opencv:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-colorspace-convert-opencv]
+    resolute: [ros-lyrical-qrb-ros-colorspace-convert-opencv]
 qrb_ros_follow_path:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-follow-path]
+    resolute: [ros-lyrical-qrb-ros-follow-path]
 qrb_ros_image_resize_opencv:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-image-resize-opencv]
+    resolute: [ros-lyrical-qrb-ros-image-resize-opencv]
 qrb_ros_imu:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-imu]
+    resolute: [ros-lyrical-qrb-ros-imu]
 qrb_ros_navigation_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-navigation-msgs]
+    resolute: [ros-lyrical-qrb-ros-navigation-msgs]
 qrb_ros_robot_base_msgs:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-robot-base-msgs]
+    resolute: [ros-lyrical-qrb-ros-robot-base-msgs]
 qrb_ros_system_monitor:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-system-monitor]
+    resolute: [ros-lyrical-qrb-ros-system-monitor]
 qrb_ros_video:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-video]
+    resolute: [ros-lyrical-qrb-ros-video]
 qrb_ros_video_test:
   ubuntu:
     noble: [ros-jazzy-qrb-ros-video-test]
+    resolute: [ros-lyrical-qrb-ros-video-test]
 rplidar_ros:
   ubuntu:
     noble: [ros-jazzy-rplidar-ros]
+    resolute: [ros-lyrical-rplidar-ros]
 rv_auto_exploration:
   ubuntu:
     noble: [ros-jazzy-rv-auto-exploration]
+    resolute: [ros-lyrical-rv-auto-exploration]
 sample_apriltag:
   ubuntu:
     noble: [ros-jazzy-sample-apriltag]
+    resolute: [ros-lyrical-sample-apriltag]
 sample_depth_estimation:
   ubuntu:
     noble: [ros-jazzy-sample-depth-estimation]
+    resolute: [ros-lyrical-sample-depth-estimation]
 sample_face_detection:
   ubuntu:
     noble: [ros-jazzy-sample-face-detection]
+    resolute: [ros-lyrical-sample-face-detection]
 sample_hand_detection:
   ubuntu:
     noble: [ros-jazzy-sample-hand-detection]
+    resolute: [ros-lyrical-sample-hand-detection]
 sample_hrnet_pose_estimation:
   ubuntu:
     noble: [ros-jazzy-sample-hrnet-pose-estimation]
+    resolute: [ros-lyrical-sample-hrnet-pose-estimation]
 sample_object_detection:
   ubuntu:
     noble: [ros-jazzy-sample-object-detection]
+    resolute: [ros-lyrical-sample-object-detection]
 sample_object_segmentation:
   ubuntu:
     noble: [ros-jazzy-sample-object-segmentation]
+    resolute: [ros-lyrical-sample-object-segmentation]
 sample_resnet101:
   ubuntu:
     noble: [ros-jazzy-sample-resnet101]
+    resolute: [ros-lyrical-sample-resnet101]
 simulation_remote_assistant:
   ubuntu:
     noble: [ros-jazzy-simulation-remote-assistant]
+    resolute: [ros-lyrical-simulation-remote-assistant]
 simulation_sample_amr_simple_motion:
   ubuntu:
     noble: [ros-jazzy-simulation-sample-amr-simple-motion]
+    resolute: [ros-lyrical-simulation-sample-amr-simple-motion]
 simulation_sample_pick_and_place:
   ubuntu:
     noble: [ros-jazzy-simulation-sample-pick-and-place]
+    resolute: [ros-lyrical-simulation-sample-pick-and-place]
 xsens_mti_ros2_driver:
   ubuntu:
     noble: [ros-jazzy-xsens-mti-ros2-driver]
+    resolute: [ros-lyrical-xsens-mti-ros2-driver]
 
 # QIRP PPA: libraries and services
 qcom-battery-client:
